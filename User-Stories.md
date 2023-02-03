@@ -1,0 +1,16 @@
+1. User Story: As a user, I would like to login in to my own account either as a student, a company or an admin in order to access personalized information. 
+https://github.com/Holyvert/2Squared-soen341project2023/issues/5
+
+2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
+https://github.com/Holyvert/2Squared-soen341project2023/issues/6
+
+
+3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.
+https://github.com/Holyvert/2Squared-soen341project2023/issues/7
+
+
+4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job postings). 
+
+https://github.com/Holyvert/2Squared-soen341project2023/issues/8 
+
+
