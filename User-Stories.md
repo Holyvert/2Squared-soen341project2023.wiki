@@ -1,4 +1,5 @@
-1. User Story: As a user, I would like to login in to my own account either as a student, a company or an admin in order to access personalized information.</br></br> https://github.com/Holyvert/2Squared-soen341project2023/issues/5
+1. User Story: As a user, I would like to login in to my own account either as a student, a company or an admin in order to access personalized information.</br>
+https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs.</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/6
 
