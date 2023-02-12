@@ -11,6 +11,9 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/14
 https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/7
+  
+Tasks:  
+https://github.com/Holyvert/2Squared-soen341project2023/issues/13  
 
 
 4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job postings).</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/8 
