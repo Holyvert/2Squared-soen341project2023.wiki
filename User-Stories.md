@@ -6,7 +6,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
  
 Tasks:  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/16  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/15
+https://github.com/Holyvert/2Squared-soen341project2023/issues/15  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/14  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
