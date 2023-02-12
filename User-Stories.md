@@ -3,6 +3,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs.</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/6
 
+/t https://github.com/Holyvert/2Squared-soen341project2023/issues/16
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
