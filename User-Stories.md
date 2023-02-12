@@ -8,7 +8,7 @@ Tasks:
 https://github.com/Holyvert/2Squared-soen341project2023/issues/16  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/15
 https://github.com/Holyvert/2Squared-soen341project2023/issues/14  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/14
+https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
