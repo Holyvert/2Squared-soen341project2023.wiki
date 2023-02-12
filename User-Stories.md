@@ -4,19 +4,19 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
 </br>  https://github.com/Holyvert/2Squared-soen341project2023/issues/6 
  
-Tasks:  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/16  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/15  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/14  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/13
+    Tasks:  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/16  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/15  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/14  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them. </br>  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7
   
 Tasks:  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/12 
-https://github.com/Holyvert/2Squared-soen341project2023/issues/11  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/10
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/12 
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/11  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/10
 
 
 4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job postings).</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/8 
