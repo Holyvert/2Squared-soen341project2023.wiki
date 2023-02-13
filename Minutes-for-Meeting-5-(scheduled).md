@@ -13,9 +13,9 @@ We realized that task #13 was related to task #10, therefore we closed #13.
 Then, we looked at what our application looked like page by page and discussed some modifications that needed to be made. This includes removing some elements in the landing page which are circled in black below. 
 <img width="1440" alt="Screen Shot 2023-02-13 at 10 46 07 AM" src="https://user-images.githubusercontent.com/94947740/218505035-22035273-7685-4829-875a-d179489f2b28.png">
 
-Concerning the login page, we discussed about removing the <Forgot password> section and perhaps adding some templates of terms and privacy policy when clicked by the user. 
+Concerning the login page, we discussed about removing the "Forgot password" section and perhaps adding some templates of terms and privacy policy when clicked by the user. 
 
-Concerning the user profile page, we discussed changing the bottom section to have their CV attachments and also add links to their GitHub and linkedIn. 
+Concerning the user profile page, we discussed changing the bottom section to have their CV attachments and also add links to their GitHub and linkedIn. Also, we discussed about making profile component a pop-ip instead of a page redirect since the template doesn't utilize a lot of space on an entire page.
 <img width="1440" alt="Screen Shot 2023-02-13 at 10 57 07 AM" src="https://user-images.githubusercontent.com/94947740/218508251-8221c8b6-4c6a-452e-b7a9-227bfb0ee1d3.png">
 
 Concerning the job-posting, the landing page will have cards with only the Title, Location, Type and Name of organization displayed. Once clicked, this will redirect you to the individual post form with all the info seen with Compass. Therefore, we will refer ourself to that template. 
