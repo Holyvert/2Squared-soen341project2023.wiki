@@ -1,4 +1,4 @@
-**January 10**
+**January 10, 2023**
 
 **Started at 1:15pm**
 
