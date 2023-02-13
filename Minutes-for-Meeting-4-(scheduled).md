@@ -12,6 +12,7 @@ We realized that task #13 was related to task #10, therefore we closed #13.
 
 Then, we looked at what our application looked like page by page and discussed some modifications that needed to be made. This includes removing some elements in the landing page which are circled in black below. 
 <img width="1440" alt="Screen Shot 2023-02-13 at 10 46 07 AM" src="https://user-images.githubusercontent.com/94947740/218505035-22035273-7685-4829-875a-d179489f2b28.png">
+Also, we mentioned that whoever is the one to work on the landing page, has to also do the nav and footer, where the nav is replacing the nav code from the landing page to the nav component. 
 
 Concerning the login page, we discussed about removing the "Forgot password" section and perhaps adding some templates of terms and privacy policy when clicked by the user. 
 
