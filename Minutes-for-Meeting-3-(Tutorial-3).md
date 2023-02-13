@@ -1,6 +1,8 @@
-Started at 1:15pm
+**January 10**
 
-Team mates present during tutorial: Ann-Marie, Isabelle, Karina, Guillaume and Oliver
+**Started at 1:15pm**
+
+**Team mates present during tutorial: Ann-Marie, Isabelle, Karina, Guillaume and Oliver**
 
 During the tutorial we discussed the templates of the sign in, sign up, profile page and especially the landing page. These templates were already made into angular components before the tutorial to have enough time to discuss about them briefly. 
 
