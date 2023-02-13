@@ -20,9 +20,9 @@ Concerning the user profile page, we discussed changing the bottom section to ha
 
 Concerning the job-posting, the landing page will have cards with only the Title, Location, Type and Name of organization displayed. Once clicked, this will redirect you to the individual post form with all the info seen with Compass. Therefore, we will refer ourself to that template. 
 
-Furthermore, we altogether purposefully create a merge conflict to get familiarized with how to solve them. 
+Furthermore, we altogether purposefully create a merge conflict to get familiarized with how to solve them. We first have to fetch. 
 ![IMG_ABD2C568ADF0-1](https://user-images.githubusercontent.com/94947740/218510343-76b92ef2-d8b9-48ae-9ff4-a4f104e1fc2b.jpeg)
-The top right section is the your version, the top left section is the version already used to the remote repo and the bottom section is the result after making the changes you want. 
+The top right section is the your version, the top left section is the version already used to the remote repo and the bottom section is the result after making the changes you want. When trying to pull, visual studio code will prevent you from doing this to avoid lost work and overwriting.
 
 
 Finally, we started to go through the issues one by one and assign story points based on the hours we think it'll take to accomplish them. We agreed that the back-end tasks will take longer since we are all not familiar with Firebase which we are using for the back-end. 
