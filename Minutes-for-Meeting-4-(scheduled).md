@@ -1,8 +1,8 @@
-January 12, 2023
+February 12, 2023
 
 Start time at 7pm
 
-All members were present
+All members were present besides Isabelle (sick)
 
 The task breakdowns for user story #5, #6 and #17 and well as their respective issues were created by Ann-Marie before the meeting.
 
