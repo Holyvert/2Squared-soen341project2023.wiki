@@ -7,3 +7,4 @@ Here you will find our meeting minutes.  <br />
 [Minutes for meeting 3](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-3-(Tutorial-3))  
 [Minutes for meeting 4](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-4-(scheduled))  
 [Minutes for meeting 5](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-5-(scheduled))
+[Minutes for meeting 6](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-6-(scheduled))
