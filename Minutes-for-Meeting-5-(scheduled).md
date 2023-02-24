@@ -4,7 +4,7 @@ Start at 10am
 
 All team members were present
 
-We finished assigning the user points for the rest of the tasks. 
+We finished assigning the user-story points for the rest of the tasks. 
 
 We assigned the tasks to team members, trying our best to divide the story points equally. 
 
