@@ -1,8 +1,8 @@
 Welcome to the 2Squared-soen341project2023 wiki!
 Here you will find our meeting minutes.  <br />   
 [User Stories](https://github.com/Holyvert/2Squared-soen341project2023/wiki/User-Stories)   
-[Acceptance Test](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Acceptance-Tests)
-[Minutes for meeting 0](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-0-(Tutorial-1)) 
+[Acceptance Tests](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Acceptance-Tests)    
+[Minutes for meeting 0](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-0-(Tutorial-1))   
 [Minutes for meeting 1](https://github.com/Holyvert/2Squared-soen341project2023/wiki/2Squared_Sprint1_meeting1_25January)  
 [Minutes for meeting 2](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-2-(Tutorial-2))  
 [Minutes for meeting 3](https://github.com/Holyvert/2Squared-soen341project2023/wiki/Minutes-for-Meeting-3-(Tutorial-3))  
