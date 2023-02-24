@@ -8,7 +8,7 @@ Jon discussed the code implementing the creation of a database in the real-time 
 
 We discussed how ngModel was deprecated but we could simply use formcontrolName as a replacement.
 
-We also realized that we had to add an extra function in app-module.ts (provideDatabase()) to connect our firebase to our vs code and be able to retrieve our database which related to ticket #12.
+We also realized that we had to add an extra function in app-module.ts (provideDatabase()) to connect our firebase to our vs code and be able to retrieve our database which related to ticket #15.
 
 Karina and Ann-Marie also showed and discussed their progress on their front-end tasks with the group.
 
