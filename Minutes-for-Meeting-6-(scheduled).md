@@ -4,7 +4,7 @@ Start time 9pm
 
 All team members were present. 
 
-Jon discussed the code implementing the creation of a database in the real-time database section of firebase. He showed us the add method of a user to the corresponding database node in Firebase. This code was implemented in the user-profile.ts with 2 functions.
+Jon discussed the code implementing the creation of a database in the real-time database section of firebase. He showed us the add method of a user to the corresponding database node in Firebase. This code was implemented in the user-profile.ts with 2 functions. He also created a branch called <Basic Implementation of Firebase> that will then be merged into main.
 <img width="1440" alt="Screen Shot 2023-02-22 at 9 01 10 PM" src="https://user-images.githubusercontent.com/94947740/221241020-94cb84ed-15a1-4bb1-8dce-c81758ab9ada.png">
 
 
