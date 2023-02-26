@@ -26,7 +26,13 @@ Furthermore, we altogether purposefully create a merge conflict to get familiari
 The top right section is the your version, the top left section is the version already used to the remote repo and the bottom section is the result after making the changes you want. When trying to pull, visual studio code will prevent you from doing this to avoid lost work and overwriting.
 
 
-Finally, we started to go through the issues one by one and assign story points based on the hours we think it'll take to accomplish them. We agreed that the back-end tasks will take longer since we are all not familiar with Firebase which we are using for the back-end. 
+Finally, we started to go through the issues one by one and assign story points based on the hours we think it'll take to accomplish them. We agreed that the back-end tasks will take longer since we are all not familiar with Firebase which we are using for the back-end.  
+A few criteria we based on estimating the time required on each task are:  
+-Past experience of each developer  
+-Amount of research required to complete each task  
+-Backend generally will take more time than frontend  
+-How straightforward the task is or if it has different dependencies/components  
+-Always decide story points as a team so it is less subjective
 
 We didn't have time to complete the assignment of story points to all issues, therefore we will meet again on Wednesday February 15, 2023 to finish the story points and assign each one to a team member. 
 
