@@ -29,4 +29,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/19  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/20
 
+    Linked User Story:
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/29
+
 
