@@ -4,7 +4,12 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
 </br>  https://github.com/Holyvert/2Squared-soen341project2023/issues/6   
 
-    Risks, probability, impact and two countermeasures: 
+    Risks, probability, impact and two countermeasures:   
+    The risks of this implementation are **_low_**. This is a necessary and core feature.  
+    The impact is **_very high_** since viewing the job postings is arguably the most important part of this application.  
+    The probability of completing this user story is around **_75%_** since there are some dependencies on a few tasks such as the 
+    front- end landing page to view the posts. The page to create the post by the employers and all the back-end tasks related 
+    to create, edit, read and delete.
  
     Tasks:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/16  
@@ -15,7 +20,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them. </br>  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7 
 
-    Risks, probability, impact and two countermeasures:   
+    Risks, probability, impact and two countermeasures:     
+ 
   
     Tasks:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/12   
