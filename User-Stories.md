@@ -1,10 +1,21 @@
 1. User Story: As a user, I would like to login in to my own account either as a student, a company or an admin in order to access personalized information.  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/5
+https://github.com/Holyvert/2Squared-soen341project2023/issues/5  
+
+    Risks, probability, and impact: 
+    The risks of this implementation are **_medium_**. One of the main risks of this user story is to miss the distinction between users: student, 
+    company and admin. It is very important to implement this feature correctly, since a mix up between users would result in the fail of main 
+    functionality for any user. This is a necessary and core feature since this is what allows user to access their personal account. 
+    Therefore, the impact is **_high_**. The probability of completing this user story is 70% since there are many dependencies related to this user 
+    story. For example, all the pages for the different users and the login page with sign in and sign out need to be completed for this to work as well 
+    as authentication.   
+    Since there's not authentication, we had to change who can read/write to the firestore, which means anyone can get in
+    Solution/Countermeasure: We'll add authentication and this will solve the issue, because anyone who will try to access the firestore will be 
+    authenticated, which means we'll be able to change the read/write permissions
 
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
 </br>  https://github.com/Holyvert/2Squared-soen341project2023/issues/6   
 
-    Risks, probability, impact: 
+    Risks, probability, impact:  
     The risks of this implementation are **_low_**. This is a necessary and core feature.  
     The impact is **_very high_** since viewing the job postings is arguably the most important part of this application.  
     The probability of completing this user story is around **_75%_** since there are some dependencies on a few tasks such as the 
@@ -35,6 +46,12 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/17   
 
     Risks, probability, impact and two countermeasures: 
+    The probability of completing this task is 65% since this issue is dependent on a lot of tasks being completed beforehand like the tasks pertaining 
+    to the first and second user story shown in this document. The impact is **_medium_** since while it is extremely important to have an admin for full 
+    control of the overview, many of the functionalities would still be present without this component. The risk is **_low_**. Besides making sure that 
+    only admin can access these features the risks related to this user story is low. A countermeasure to assure that all the functionalities of admin 
+    are working is to implement testing like unit testing and integration testing to assure that all components of admin are working properly like adding 
+    and deleting user, posting as well as editing purposes. 
 
     Tasks related to #17:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/18  
