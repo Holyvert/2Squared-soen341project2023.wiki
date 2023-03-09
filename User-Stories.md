@@ -40,13 +40,13 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     Linked User Story:   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/43  
     
-    Tasks:   
+    Tasks related to #42:   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/44  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/45  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/46  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/47
   
-    Tasks:  
+    Tasks related #7:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/12   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/11    
     https://github.com/Holyvert/2Squared-soen341project2023/issues/10  
