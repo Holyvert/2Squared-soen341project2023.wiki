@@ -31,8 +31,11 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them. </br>  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7 
 
-    Risks, probability, impact and two countermeasures:     
-    
+    Linked User Story:  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/41  
+
+    Linked User Story:  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/42
   
     Tasks:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/12   
