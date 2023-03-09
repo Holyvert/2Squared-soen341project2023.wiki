@@ -37,7 +37,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     Tasks:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/12   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/11    
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/10. 
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/10  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/40
 
 
 4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job postings).</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/8   
