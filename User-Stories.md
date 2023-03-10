@@ -65,7 +65,14 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
     Tasks related to #48:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/54  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/55
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/55  
+
+    Linked user Story: As a student, I would like get informed if I have been selected for interview   
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/59  
+   
+    Tasks related to #59:   
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/60  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/61
   
     Tasks related #7:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/12   
