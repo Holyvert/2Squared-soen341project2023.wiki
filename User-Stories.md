@@ -16,8 +16,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
     Tasks:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/53
 
-2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
-</br>  https://github.com/Holyvert/2Squared-soen341project2023/issues/6   
+2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs.  
+https://github.com/Holyvert/2Squared-soen341project2023/issues/6   
 
     Risks, probability, impact:  
     The risks of this implementation are **_low_**. This is a necessary and core feature.  
@@ -32,7 +32,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
     https://github.com/Holyvert/2Squared-soen341project2023/issues/14  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
-3. User Story: As an employer, I want to upload job postings so that students can view and apply to them. </br>  
+3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7 
 
     Linked User Story: As a student, I would like to apply to job-posts.   
@@ -51,7 +51,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/51    
     https://github.com/Holyvert/2Squared-soen341project2023/issues/52
 
-    Linked User Story:   
+    Linked User Story: As an employer, I would like to edit my posts after uploading them   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/43  
     
     Tasks related to #43:   
@@ -60,7 +60,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/46  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/47    
 
-    Linked user Story:   
+    Linked user Story: As an employer, I would like to delete my post after uploading  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/48  
 
     Tasks related to #48:  
@@ -74,9 +74,11 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/40
 
 
-4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job postings).</br> https://github.com/Holyvert/2Squared-soen341project2023/issues/8   
+4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job  
+ postings)  
+https://github.com/Holyvert/2Squared-soen341project2023/issues/8   
 
-    Linked User Story:  
+    Linked User Story: User Story: As a student, I would like to manage my profile after logging in 
     https://github.com/Holyvert/2Squared-soen341project2023/issues/17   
 
     Risks, probability, impact and two countermeasures: 
@@ -92,7 +94,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/19  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/20
 
-    Linked User Story:  
+    Linked User Story: User Story: As an employer, I would like to manage my profile after logging in  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/29
 
 
