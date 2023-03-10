@@ -38,7 +38,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/42  
      
     Tasks related to #42:  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/49  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/49   
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/51 
     https://github.com/Holyvert/2Squared-soen341project2023/issues/52
 
     Linked User Story:   
