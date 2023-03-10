@@ -35,15 +35,20 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them. </br>  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7 
 
-    Linked User Story:  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/41  
-
-    Linked User Story:  
+    Linked User Story: As a student, I would like to apply to job-posts.   
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/41 
+ 
+    Tasks related to #41:  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/50  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/56  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/57  
+    
+    Linked User Story: As an employer, I would like to select the students that have applied to my posts to interview  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/42  
      
     Tasks related to #42:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/49   
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/51 
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/51    
     https://github.com/Holyvert/2Squared-soen341project2023/issues/52
 
     Linked User Story:   
