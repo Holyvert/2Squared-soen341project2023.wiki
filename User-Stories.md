@@ -10,7 +10,11 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/5
     as authentication.   
     Since there's not authentication, we had to change who can read/write to the firestore, which means anyone can get in
     Solution/Countermeasure: We'll add authentication and this will solve the issue, because anyone who will try to access the firestore will be 
-    authenticated, which means we'll be able to change the read/write permissions
+    authenticated, which means we'll be able to change the read/write permissions. 
+ 
+
+    Tasks:  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/53
 
 2. User Story: As a student, I would like to browse through the job postings to view all of the available jobs. 
 </br>  https://github.com/Holyvert/2Squared-soen341project2023/issues/6   
