@@ -5,4 +5,7 @@ Acceptance Test for issue #5 ([Reference #81](https://github.com/Holyvert/2Squar
 Acceptance Test for issue #41 [(Reference #85)](https://github.com/Holyvert/2Squared-soen341project2023/issues/85)  
 Acceptance Test for issue #42 ([Reference #86](https://github.com/Holyvert/2Squared-soen341project2023/issues/86))  
 Acceptance Test for issue #43 ([Reference #87](https://github.com/Holyvert/2Squared-soen341project2023/issues/87))   
-Acceptance Test for issue #48 ([Reference #88](https://github.com/Holyvert/2Squared-soen341project2023/issues/88))  
+Acceptance Test for issue #48 ([Reference #88](https://github.com/Holyvert/2Squared-soen341project2023/issues/88))    
+Acceptance Test for issue #29 ([Reference #83](https://github.com/Holyvert/2Squared-soen341project2023/issues/83))  
+Acceptance Test for issue #8 ([Reference #84](https://github.com/Holyvert/2Squared-soen341project2023/issues/84))  
+Acceptance Test for issue #59 ([Reference #82](https://github.com/Holyvert/2Squared-soen341project2023/issues/82))
