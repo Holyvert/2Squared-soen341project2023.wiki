@@ -137,7 +137,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
     https://github.com/Holyvert/2Squared-soen341project2023/issues/17   
 
     Risks, probability, impact and two countermeasures: 
-    The probability of completing this task is 65% since this issue is dependent on a lot of tasks being completed beforehand like the tasks pertaining 
+    The probability of completing this task is **_65%_** since this issue is dependent on a lot of tasks being completed beforehand like the tasks 
+    pertaining 
     to the first and second user story shown in this document. The impact is **_medium_** since while it is extremely important to have an admin for full 
     control of the overview, many of the functionalities would still be present without this component. The risk is **_medium_**. We must make sure 
     that only admin can access these features the risks related to this user story is medium since for student it is important they show their 
@@ -153,7 +154,8 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
     Linked User Story: User Story: As an employer, I would like to manage my profile after logging in  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/29
     Risks, probability, impact and two countermeasures: 
-    The probability of completing this task is 65% since this issue is dependent on a lot of tasks being completed beforehand like the tasks pertaining 
+    The probability of completing this task is **_65%_** since this issue is dependent on a lot of tasks being completed beforehand like the tasks 
+    pertaining 
     to the first and second user story shown in this document. The impact is **_medium_** since while it is extremely important to have an admin for full 
     control of the overview, many of the functionalities would still be present without this component. The risk is **_low_**. Besides making sure that 
     only admin can access these features the risks related to this user story is low. The profile for the employer is less important than the student 
