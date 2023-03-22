@@ -2,6 +2,7 @@
 https://github.com/Holyvert/2Squared-soen341project2023/issues/5  
 
     Risks, probability, and impact: 
+  
     The risks of this implementation are **_medium_**. One of the main risks of this user story is to miss the distinction between users: student, 
     company and admin. It is very important to implement this feature correctly, since a mix up between users would result in the fail of main 
     functionality for any user. This is a necessary and core feature since this is what allows user to access their personal account. 
@@ -34,6 +35,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/6
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/7   
+
     Risks, probability, impact:   
     The risk is that some of the new postings can have the same ID as some of the postings that exist. Countermeasure is that we added the                
     while loop that checks for already existing IDs. The risks of this implementation are **_medium_**. The probability of completing this user story is 
@@ -42,6 +44,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
     Linked User Story: As a student, I would like to apply to job-posts.   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/41   
+
      Risks, probability, impact:     
      The risks is a student can apply twice to the same postings. Countermeasure is we will delete the button on page once "apply" is clicked and we will 
      check if the post is already in the database in JobsApplied node of the student. The risks of this implementation are **_low_**. There is no risks 
@@ -57,6 +60,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     
     Linked User Story: As an employer, I would like to select the students that have applied to my posts to interview  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/42    
+
     Risks, probability, impact:    
     The risk is that the employer can select a student for interview multiple times. Our countermeasure is that the student will be deleted from the 
     candidates property in the database and will be added to the selectedForInterview property. The risks of this implementation are **_low_** since the 
@@ -104,6 +108,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
     Linked user Story: As a student, I would like get informed if I have been selected for interview   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/59  
+  
     Risks, probability, impact:     
     The risk here is that a student who has not applied gets notified of an interview. The countermeasure is that we will properly add the students name 
     into the specific posting itself into a list "students" so that the posting knows exactly who applies to this. Therefore, when an employer chooses, 
@@ -126,6 +131,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 4. User Story: As an admin, I want to be able to oversee all user profiles and job postings (ex: add or modify job  
  postings)  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/8   
+
     Risks, probability, impact and two countermeasures:  
     The risk of this user story is making sure no one can become admin and be able to oversee and change data within the service. A countermeasure to 
     this is using firebase as the admin feature and therefore, only people who have been given access can look at this data and have this power. The 
@@ -136,7 +142,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
     Linked User Story: User Story: As a student, I would like to manage my profile after logging in 
     https://github.com/Holyvert/2Squared-soen341project2023/issues/17   
 
-    Risks, probability, impact and two countermeasures: 
+    Risks, probability, impact and two countermeasures:    
     The probability of completing this task is **_65%_** since this issue is dependent on a lot of tasks being completed beforehand like the tasks 
     pertaining 
     to the first and second user story shown in this document. The impact is **_medium_** since while it is extremely important to have an admin for full 
@@ -152,8 +158,9 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
     https://github.com/Holyvert/2Squared-soen341project2023/issues/20
 
     Linked User Story: User Story: As an employer, I would like to manage my profile after logging in  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/29
-    Risks, probability, impact and two countermeasures: 
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/29  
+
+    Risks, probability, impact and two countermeasures:  
     The probability of completing this task is **_65%_** since this issue is dependent on a lot of tasks being completed beforehand like the tasks 
     pertaining 
     to the first and second user story shown in this document. The impact is **_medium_** since while it is extremely important to have an admin for full 
