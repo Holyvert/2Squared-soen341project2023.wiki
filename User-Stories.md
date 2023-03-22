@@ -59,6 +59,9 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
 
     Linked User Story: As an employer, I would like to edit my posts after uploading them   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/43  
+
+    Risks, probability, impact:      
+    The risk is that the employer can edit their posts without uploading an image since the image is not autofilled. The countermeasure is that we added a required attribute for the Image.
     
     Tasks related to #43:   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/44  
@@ -67,7 +70,11 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/47    
 
     Linked user Story: As an employer, I would like to delete my post after uploading  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/48  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/48    
+    
+    Risks, probability, impact:     
+    The risk is that it deletes the post and the student still has it in their appliedTo attribute. The countermeasure is that we check in the database if there is a value in the appliedTo values exists in the job postings node, if not we delete it from the appliedTo in the Student.
+
 
     Tasks related to #48:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/54  
