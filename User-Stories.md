@@ -33,10 +33,14 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/6
     https://github.com/Holyvert/2Squared-soen341project2023/issues/13
 
 3. User Story: As an employer, I want to upload job postings so that students can view and apply to them.  
-https://github.com/Holyvert/2Squared-soen341project2023/issues/7 
+https://github.com/Holyvert/2Squared-soen341project2023/issues/7   
+    Risks, probability, impact:   
+    The risk is that some of the new postings can have the same ID as some of the postings that exist. Countermeasure is that we added the                while loop that checks for already existing IDs. 
 
     Linked User Story: As a student, I would like to apply to job-posts.   
     https://github.com/Holyvert/2Squared-soen341project2023/issues/41 
+     Risks, probability, impact:     
+     The risks is a student can apply twice to the same postings. Countermeasure is we will delete the button on page once "apply" is clicked and we will check if the post is already in the database in JobsApplied node of the student.
  
     Tasks related to #41:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/50  
@@ -44,7 +48,9 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/7
     https://github.com/Holyvert/2Squared-soen341project2023/issues/57  
     
     Linked User Story: As an employer, I would like to select the students that have applied to my posts to interview  
-    https://github.com/Holyvert/2Squared-soen341project2023/issues/42  
+    https://github.com/Holyvert/2Squared-soen341project2023/issues/42    
+    Risks, probability, impact:    
+    The risk is that the employer can select a student for interview multiple times. Our countermeasure is that the student will be deleted from the candidates property in the database and will be added to the selectedForInterview property.
      
     Tasks related to #42:  
     https://github.com/Holyvert/2Squared-soen341project2023/issues/49   
