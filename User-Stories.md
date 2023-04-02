@@ -172,6 +172,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
 
 5. User Story: As a student, I would like to save posts to a favorite section (Additional Feature):  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/111  
+
  Risks, probability, impact and two countermeasures:  
     There is little risk to this user story as it is an additional feature and it is merely adding a post to a new section. It is important to add the 
     remove functionality since it would be annoying for a student if it were not implement. Therefore, the risk of this user story is **_low_**. The 
@@ -181,6 +182,7 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/111
 
 6. User Story: As a user, I would like to search posts in a search bar to easily find what I want specifically.  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/112  
+
 Risks, probability, impact and two countermeasures:  
     There is little risk to this user story as it is an additional feature and it is merely narrowing the search of posts. It is important to make sure 
     that posts are showing up based on the keywords provided. Therefore, the risk of this user story is **_low_**. The impact of this user story is also 
