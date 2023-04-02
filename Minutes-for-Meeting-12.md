@@ -4,7 +4,7 @@ March 31, 2023
 
 All team members were present
 
-We split up the rest of the acceptance tests. Verified with Jimi that we only have 2 extra features, so we don't need to do a third. 
+We split up the rest of the acceptance tests and also spit the remaining tasks from Sprint 3 (https://github.com/Holyvert/2Squared-soen341project2023/issues/97 and https://github.com/Holyvert/2Squared-soen341project2023/issues/95). Verified with Jimi that we only have 2 extra features, so we don't need to do a third. 
 
 We also discussed what the presentation would be on. Since there is no information on Moodle, Ann-Marie asked the teacher in class. The teacher mentioned to link our project back the course objectives. Also, Jimi mentioned how there should be a brief demo of the project during the presentation. 
 
