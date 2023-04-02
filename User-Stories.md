@@ -1,7 +1,7 @@
 1. User Story: As a user, I would like to login in to my own account either as a student, a company or an admin in order to access personalized information.  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/5  
 
-    Risks, probability, and impact: 
+    Risks, probability, and impact:  
   
     The risks of this implementation are **_medium_**. One of the main risks of this user story is to miss the distinction between users: student, 
     company and admin. It is very important to implement this feature correctly, since a mix up between users would result in the fail of main 
@@ -173,21 +173,23 @@ https://github.com/Holyvert/2Squared-soen341project2023/issues/8
 5. User Story: As a student, I would like to save posts to a favorite section (Additional Feature):  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/111  
 
- Risks, probability, impact and two countermeasures:  
+    Risks, probability, impact and two countermeasures:  
     There is little risk to this user story as it is an additional feature and it is merely adding a post to a new section. It is important to add the 
     remove functionality since it would be annoying for a student if it were not implement. Therefore, the risk of this user story is **_low_**. The 
     impact of this user story is also **_low_** since it is not a necessary feature. The probability of completing this user story is high, like 
     **_90%_**, since the logic has already been done in the add to applied section. In order to limit the risk of this user story, we can do unit test to 
     remove and add posts to favorite section.  
 
+
 6. User Story: As a user, I would like to search posts in a search bar to easily find what I want specifically.  
 https://github.com/Holyvert/2Squared-soen341project2023/issues/112  
 
-Risks, probability, impact and two countermeasures:  
+    Risks, probability, impact and two countermeasures:  
     There is little risk to this user story as it is an additional feature and it is merely narrowing the search of posts. It is important to make sure 
     that posts are showing up based on the keywords provided. Therefore, the risk of this user story is **_low_**. The impact of this user story is also 
     **_low_** since it is not a necessary feature and the site would work perfectly well without it. The probability of completing this user story is 
     medium, like **_80%_**, since the logic has not already been completed, however angular provides help with the search bar, so it should not be a 
     problem. A countermeasure to limit the risk of this user story would be to create unit tests that search based on position, title or company and 
-    makes sure the available posting are correct.
+    makes sure the available posting are correct.  
+
 
