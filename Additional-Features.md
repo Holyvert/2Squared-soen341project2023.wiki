@@ -8,3 +8,4 @@ When a student browses possible job postings, they can add a posting to a favori
 
 3. Confirmation Email  
 When you register as a student or an employer, a confirmation email will be sent. This feature is when someone signs up initially to be part of our website to participate in the activities our services offer such as: browse and apply to a job posting, create and delete job postings, etc.  
+*** This additional feature is no longer required, since only two are necessary, so we are picking the first two.
